@@ -19,11 +19,18 @@ to reduce unnecessary electricity consumption.
 - Arduino
 - LED
 - Resistors
+- Breadboard
 - Connecting Wires
 
 ### Technologies Used
 - Arduino Programming
 - Embedded C
+
+- ### Applications
+- Smart cities
+- Automatic street lighting
+- Energy conservation
+- Road lighting systems
 
 ### Working
 The LDR sensor detects the surrounding light intensity.
