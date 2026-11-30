@@ -35,4 +35,8 @@ During darkness, the street light automatically turns ON.
 - Fog detection.
 - IoT-based monitoring.
 
+- ## Project Image
+
+![Weather Adaptive Smart Street Light](smart%20street%20light.jpeg)
+
 
