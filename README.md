@@ -26,7 +26,7 @@ to reduce unnecessary electricity consumption.
 - Arduino Programming
 - Embedded C
 
-- ### Applications
+  ### Applications
 - Smart cities
 - Automatic street lighting
 - Energy conservation
